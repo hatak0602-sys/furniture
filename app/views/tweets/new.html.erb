@@ -1,0 +1,40 @@
+<h1>Furniture Shopping</h1>
+<h3>家具を投稿する</h3>
+
+<%= form_for @tweet do |f| %>
+
+  <div class="field">
+    <%= f.label :size, "サイズ" %>
+    <%= f.text_field :size, size: 30 %>
+  </div>
+
+  <div class="field">
+    <%= f.label :material, "材料" %>
+    <%= f.text_field :material, size: 30 %>
+  </div>
+
+  <div class="field">
+    <%= f.label :price, "価格" %>
+    <%= f.number_field :price, size: 10 %>
+  </div>
+
+  <div class="field">
+    <%= f.label :made, "産地" %>
+    <%= f.text_field :made, size: 30 %>
+  </div>
+
+  <div class="field">
+    <%= f.label :color, "色" %>
+    <%= f.text_field :color, size: 30 %>
+  </div>
+
+  <div class="field">
+    <%= f.label :image, "写真" %>
+    <%= f.text_field :image, size: 30 %>
+  </div>
+
+  <%= f.submit "投稿する" %>
+
+<% end %>
+
+<%= link_to "一覧に戻る", tweets_path %>

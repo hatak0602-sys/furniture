@@ -1,0 +1,23 @@
+<h1>家具一覧</h1>
+
+<%= link_to "家具を追加する", new_tweet_path %>
+
+<hr>
+
+<% @tweets.each do |tweet| %>
+
+  <p>サイズ：<%= tweet.size %></p>
+
+  <p>材質：<%= tweet.material %></p>
+
+  <p>価格：<%= tweet.price %>円</p>
+
+  <p>産地：<%= tweet.made %></p>
+
+  <p>色：<%= tweet.color %></p>
+
+  <p>画像：<%= tweet.image %></p>
+
+  <hr>
+
+<% end %>

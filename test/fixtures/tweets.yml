@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  size: MyString
+  material: MyString
+  price: 1
+  made: MyString
+  color: MyString
+  image: MyString
+
+two:
+  size: MyString
+  material: MyString
+  price: 1
+  made: MyString
+  color: MyString
+  image: MyString
